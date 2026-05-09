@@ -1,0 +1,116 @@
+/* 主题变量 */
+:root{
+  --bg:#0f172a;
+  --card:rgba(255,255,255,0.08);
+  --text:white;
+  --btn:rgba(255,255,255,0.1);
+}
+
+body.light{
+  --bg:#f1f5f9;
+  --card:rgba(0,0,0,0.05);
+  --text:#0f172a;
+  --btn:rgba(0,0,0,0.08);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:var(--bg);
+  overflow:hidden;
+  padding:20px;
+  transition:0.4s;
+}
+
+/* 粒子 */
+#tsparticles{
+  position:absolute;
+  width:100%;
+  height:100%;
+  z-index:0;
+}
+
+/* 卡片 */
+.card{
+  position:relative;
+  z-index:1;
+  width:360px;
+  padding:40px;
+  text-align:center;
+
+  border-radius:25px;
+  background:var(--card);
+  backdrop-filter:blur(25px);
+
+  border:1px solid rgba(255,255,255,0.2);
+
+  color:var(--text);
+  box-shadow:0 20px 60px rgba(0,0,0,0.6);
+
+  transition:0.2s;
+  transform-style:preserve-3d;
+}
+
+.avatar{
+  width:110px;
+  border-radius:50%;
+  margin-bottom:20px;
+}
+
+p{
+  opacity:0.8;
+  margin-bottom:10px;
+}
+
+#time{
+  font-size:12px;
+  opacity:0.6;
+  margin-bottom:15px;
+}
+
+/* 按钮 */
+button{
+  margin-bottom:15px;
+  padding:10px 15px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  background:var(--btn);
+  color:var(--text);
+}
+
+.buttons{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.buttons a{
+  text-decoration:none;
+  color:var(--text);
+  padding:12px;
+  border-radius:12px;
+  background:var(--btn);
+  transition:0.3s;
+}
+
+.buttons a:hover{
+  transform:scale(1.05);
+}
+
+/* 手机适配 */
+@media(max-width:600px){
+  .card{
+    width:90%;
+    padding:25px;
+  }
+}
